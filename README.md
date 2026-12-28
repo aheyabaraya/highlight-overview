@@ -4,20 +4,7 @@
 
 이 저장소는 어떻게 생각하고 설계했는지를 5분 안에 읽을 수 있게 정리한 소개본입니다. 구조는 그대로 보여 주고 내용은 묶어서 요약했으며, 전체 코드는 비공개로 두고 면접에서 화면으로 보여 드릴 수 있습니다.
 
-## 결과 영상
-
-| 시험 | 내용 | 영상 |
-|---|---|---|
-| 시험 01 | 루아 엔딩 · 20초 | [보기](https://youtu.be/DAEs-mrlDMc) |
-| 시험 01 | 새얀 비 공연 · 편집 시험본 20초 | [보기](https://youtu.be/P8y_KHzJ3RU) |
-| 시험 03 | 새얀 · 30초 | [보기](https://youtu.be/yaDz_Re7rfU) |
-| 테스트 07 | 새얀 결투 · 32초 | [보기](https://youtu.be/86jmbasfkkc) |
-| 테스트 09 | 새얀 홍보 PV · 45초 | [보기](https://youtu.be/zdtri6GXlpc) |
-
-시험 02(루아 해피엔딩 30초)는 완성 영상 파일이 남아 있지 않아 링크가 없고, 그때 만든 스틸은 포트폴리오에 실려 있습니다.
-
 - 포트폴리오: https://ax-portfolio-delta.vercel.app (해결 02가 이 워크플로우입니다)
-- 영상 모음: https://ax-portfolio-delta.vercel.app/watch/
 
 ## 왜 만들었나
 
